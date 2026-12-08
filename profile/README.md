@@ -1,3 +1,5 @@
+> **Discontinued:** PowMCP's hosted service was discontinued on 2026-12-08 and this repository is archived for reference. Questions: support@powmcp.com
+
 <img src="https://powmcp.com/images/logo/favicon/favicon-256.png" alt="PowMCP" width="96" />
 
 # PowMCP
